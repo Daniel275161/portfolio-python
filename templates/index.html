@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Daniel Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- ICON -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+    <!-- PARTICLES BACKGROUND -->
+
+    <div id="particles-js"></div>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Daniel.
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="#">Home</a></li>
+
+            <li><a href="#">About</a></li>
+
+            <li><a href="#">Skills</a></li>
+
+            <li><a href="#">Projects</a></li>
+
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <!-- FOTO PROFIL -->
+
+        <div class="profile-wrapper">
+
+            <img
+            src="{{ url_for('static', filename='images/profile.jpg') }}"
+            class="profile-image">
+
+            <div class="online-dot"></div>
+
+        </div>
+
+        <!-- TEXT -->
+
+        <h3>HELLO, WORLD!</h3>
+
+        <h1>Daniel Manik</h1>
+
+        <h2>
+            <span class="typing"></span>
+        </h2>
+
+        <p>
+            Mahasiswa Sistem Informasi yang fokus pada
+            UI/UX Design, Web Development,
+            Digital Marketing, dan Data Analyst.
+        </p>
+
+        <!-- BUTTON -->
+
+        <div class="hero-buttons">
+
+            <a href="#" class="btn-primary">
+                View Projects
+            </a>
+
+            <a href="#" class="btn-secondary">
+                Contact Me
+            </a>
+
+        </div>
+
+    </section>
+    <!-- ABOUT SECTION -->
+     <!-- SKILLS SECTION -->
+
+<section class="skills section" id="skills">
+
+    <div class="section-title">
+
+        Skills & <span>Expertise</span>
+
+    </div>
+
+    <!-- SKILL TAGS -->
+
+    <div class="skills-tags">
+
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>Flask</span>
+        <span>UI/UX</span>
+        <span>Figma</span>
+        <span>Canva</span>
+        <span>MySQL</span>
+        <span>Digital Marketing</span>
+        <span>Data Analyst</span>
+
+    </div>
+
+    <!-- SKILL CARDS -->
+
+    <div class="skills-cards">
+
+        <!-- CARD 1 -->
+
+        <div class="skill-card">
+
+            <img
+            src="{{ url_for('static', filename='images/project1.jpg') }}">
+
+            <h3>Web Development</h3>
+
+            <ul>
+
+                <li>Frontend Development</li>
+
+                <li>Responsive Design</li>
+
+                <li>Database Integration</li>
+
+                <li>Modern UI Design</li>
+
+            </ul>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="skill-card">
+
+            <img
+            src="{{ url_for('static', filename='images/project2.jpg') }}">
+
+            <h3>UI/UX Design</h3>
+
+            <ul>
+
+                <li>Wireframing</li>
+
+                <li>Prototype Design</li>
+
+                <li>User Interface</li>
+
+                <li>User Experience</li>
+
+            </ul>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="skill-card">
+
+            <img
+            src="{{ url_for('static', filename='images/project3.jpg') }}">
+
+            <h3>Data Analyst</h3>
+
+            <ul>
+
+                <li>Data Cleaning</li>
+
+                <li>Visualization</li>
+
+                <li>Spreadsheet</li>
+
+                <li>Dashboard Analysis</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about section" id="about">
+
+    <div class="section-title">
+
+        About <span>Me</span>
+
+    </div>
+
+    <div class="about-container">
+
+        <!-- TEXT -->
+
+        <div class="about-text">
+
+            <p>
+                Saya adalah mahasiswa Sistem Informasi
+                yang memiliki minat dalam UI/UX Design,
+                Web Development, Data Analyst,
+                dan Digital Marketing.
+            </p>
+
+            <p>
+                Saya suka membuat tampilan modern,
+                user-friendly, dan interaktif
+                untuk memberikan pengalaman terbaik
+                kepada pengguna.
+            </p>
+
+            <!-- ABOUT GRID -->
+
+            <div class="about-grid">
+
+                <div class="about-card">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <h4>Location</h4>
+
+                    <p>Semarang, Indonesia</p>
+
+                </div>
+
+                <div class="about-card">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                    <h4>Education</h4>
+
+                    <p>UNNES - Sistem Informasi</p>
+
+                </div>
+
+                <div class="about-card">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <h4>Email</h4>
+
+                    <p>danielmanik@gmail.com</p>
+
+                </div>
+
+                <div class="about-card">
+
+                    <i class="fa-solid fa-code"></i>
+
+                    <h4>Experience</h4>
+
+                    <p>Frontend & UI Design</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CODE BOX -->
+
+        <div class="code-box">
+
+<pre>
+{
+  "name": "Daniel Manik",
+  "role": "UI/UX Designer",
+  "skills": [
+    "Python",
+    "Flask",
+    "UI/UX",
+    "Data Analyst"
+  ],
+  "status": "Open To Work"
+}
+</pre>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- TYPING JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- PARTICLES JS -->
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
